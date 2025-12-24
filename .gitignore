@@ -1,0 +1,31 @@
+# ----------------------------------
+# Ignore everything by default
+*
+# ----------------------------------
+
+# Allow src structure
+!src/
+!src/main/
+!src/main/java/
+!src/main/java/**
+
+# ----------------------------------
+# Explicit ignores (safety + clarity)
+src/test/
+src/main/resources/
+target/
+.idea/
+.mvn/
+
+# ----------------------------------
+# Ignore common file types
+*.xml
+*.txt
+*.md
+*.cmd
+
+# ----------------------------------
+# Allow required root files
+!.gitignore
+!pom.xml
+!SonarQube_Report.jpeg
